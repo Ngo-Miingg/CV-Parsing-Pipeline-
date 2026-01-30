@@ -1,0 +1,9 @@
+streamlit
+pdf2image
+paddleocr
+opencv-python-headless
+transformers
+torch
+sqlalchemy
+openai  # hoặc groq/grok-api nếu dùng API xAI
+poppler-utils  # cho pdf2image (cài hệ thống)

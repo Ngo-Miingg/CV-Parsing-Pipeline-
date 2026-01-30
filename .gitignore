@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.venv/
+venv/
+.env
+
+# OS/IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Data / outputs
+data/
+runs/
+uploads/
+out/
+*.db
+*.sqlite
+*.sqlite3
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
